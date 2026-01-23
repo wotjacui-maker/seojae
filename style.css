@@ -15,7 +15,7 @@ body {
 }
 
 h1 {
-	font-family: testfont;
+	font-family: serif;
 	font-size: 40pt;
 	color: deeppink;
 	font-style: ;
@@ -62,7 +62,7 @@ a{
 }
 
 li{
-		background-color: lightpink;
+	
 		width: 300px;
 
 
